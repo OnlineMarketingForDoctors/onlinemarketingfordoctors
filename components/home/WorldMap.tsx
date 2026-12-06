@@ -73,7 +73,7 @@ export function WorldMap({ cards, extraPins, showreel }: Props) {
   }, [cards]);
 
   return (
-    <div className="globe rv" style={{ "--d": ".35s" } as CSSProperties} role="group" aria-label="Clients we work with around the world, and their results">
+    <div className="globe rv" style={{ "--d": ".1s" } as CSSProperties} role="group" aria-label="Clients we work with around the world, and their results">
       <div className="globe-map" ref={mapRef}>
         <Image className="globe-img" src="/assets/world-map.svg" alt="" width={1000} height={389} priority unoptimized />
         <svg className="tethers" ref={svgRef} aria-hidden="true">
