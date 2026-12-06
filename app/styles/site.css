@@ -131,16 +131,13 @@
     radial-gradient(50% 45% at 50% 32%,rgba(0,219,152,.13),rgba(0,219,152,.05) 45%,transparent 75%),
     radial-gradient(35% 30% at 50% 88%,rgba(0,219,152,.06),transparent 70%);
 }
-/* Two columns over the map: the headline, set flush right so it meets the
-   offer beside it, and the offer, set flush left. */
+/* Two columns over the map: the headline, and the offer beside it. */
 .hero-head{
   display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:center;
   padding-top:clamp(36px,5vw,72px);
 }
 .hero-head h1{
-  text-align:right;font-size:clamp(2rem,3.3vw,3.3rem);line-height:1.06;text-wrap:balance;
-  padding-right:clamp(28px,4vw,72px);border-right:2px solid var(--green);
-  margin-right:calc(-1 * clamp(28px,4vw,72px) / 2 - 1px);
+  text-align:left;font-size:clamp(2rem,3.3vw,3.3rem);line-height:1.06;text-wrap:balance;
 }
 .hero-side{max-width:560px}
 .hero-sub{font-size:clamp(1rem,1.2vw,1.12rem);line-height:1.6;color:var(--on-dark-2);margin-bottom:18px}
@@ -228,7 +225,6 @@
 /* ---------- tablets and phones: one column, headline over the offer ---------- */
 @media (max-width:1100px){
   .hero-head{grid-template-columns:1fr;gap:20px}
-  .hero-head h1{text-align:left;padding:0 0 0 18px;border-right:0;border-left:2px solid var(--green);margin:0}
   .hero-side{max-width:640px}
 }
 
