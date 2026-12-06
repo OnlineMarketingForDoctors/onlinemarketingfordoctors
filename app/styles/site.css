@@ -134,7 +134,7 @@
 /* Two columns over the map: the headline, and the offer beside it. */
 .hero-head{
   display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:center;
-  padding-top:clamp(36px,5vw,72px);
+  padding-top:clamp(12px,1.6vw,24px);
 }
 .hero-head h1{
   text-align:left;font-size:clamp(2rem,3.3vw,3.3rem);line-height:1.06;text-wrap:balance;
@@ -155,7 +155,7 @@
 
 /* The map is the full width of the page. Cards are placed in the map's own
    coordinates, so they stay over the same country at every width. */
-.globe{position:relative;margin-top:clamp(60px,6vw,96px);padding:0 clamp(8px,2vw,32px) clamp(40px,4vw,70px)}
+.globe{position:relative;margin-top:clamp(100px,10vw,150px);padding:0 clamp(8px,2vw,32px) clamp(40px,4vw,70px)}
 .globe-map{position:relative;width:min(1500px,100%);margin-inline:auto;aspect-ratio:1000/389}
 .globe-img{position:absolute;inset:0;width:100%;height:100%;opacity:.95;filter:drop-shadow(0 0 40px rgba(0,219,152,.1))}
 
