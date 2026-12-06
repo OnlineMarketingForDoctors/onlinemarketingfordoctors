@@ -148,7 +148,11 @@
   grid-template-rows:var(--row) var(--row);gap:var(--gap);
 }
 .hero-cta > .btn{height:100%}
-.hero-cta .badge-g{min-height:0;height:100%;padding-block:0}
+/* no frame: the rating reads as a line of proof under the button, not a second button */
+.hero-cta .badge-g{
+  min-height:0;height:100%;padding:0 0 0 2px;
+  background:none;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;
+}
 .hero-cta .reel{grid-column:2;grid-row:1 / span 2}
 .badge-g{text-decoration:none;transition:border-color .2s}
 .badge-g:hover{border-color:rgba(255,255,255,.35)}
