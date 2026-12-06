@@ -4,6 +4,9 @@ import type { HomeHero } from "./types";
 export const homeHero: HomeHero = {
   heading:
     "Looking for a Medical Marketing Agency That Delivers Sustainable, Tracked Patient Growth for Your Clinic?",
+  subheading:
+    "We help clinics attract and convert more qualified patients through a proven, data-driven marketing system – with clear tracking from enquiry to booked procedures, so you can see what is driving real growth.",
+  ctaLead: "Find out if our system is the right fit for your clinic.",
   primaryCta: { label: "Book a strategy call", href: "/discovery-call-booking/" },
   secondaryCta: { label: "Learn more", href: "#more" },
   // Cards sit over oceans and empty land, clear of the pins they point to.

@@ -131,13 +131,21 @@
     radial-gradient(50% 45% at 50% 32%,rgba(0,219,152,.13),rgba(0,219,152,.05) 45%,transparent 75%),
     radial-gradient(35% 30% at 50% 88%,rgba(0,219,152,.06),transparent 70%);
 }
-.hero-head{text-align:center;padding-top:clamp(20px,2.5vw,36px)}
-.hero-head h1{
-  max-width:25ch;margin-inline:auto;
-  font-size:clamp(2rem,3.6vw,3.5rem);line-height:1.06;text-wrap:balance;
+/* Two columns over the map: the headline, set flush right so it meets the
+   offer beside it, and the offer, set flush left. */
+.hero-head{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:center;
+  padding-top:clamp(36px,5vw,72px);
 }
-.hero-head .hero-actions{justify-content:center;margin-top:clamp(24px,2.6vw,36px)}
-.hero-trust{display:flex;justify-content:center;margin-top:22px}
+.hero-head h1{
+  text-align:right;font-size:clamp(2rem,3.3vw,3.3rem);line-height:1.06;text-wrap:balance;
+  padding-right:clamp(28px,4vw,72px);border-right:2px solid var(--green);
+  margin-right:calc(-1 * clamp(28px,4vw,72px) / 2 - 1px);
+}
+.hero-side{max-width:560px}
+.hero-sub{font-size:clamp(1rem,1.2vw,1.12rem);line-height:1.6;color:var(--on-dark-2);margin-bottom:18px}
+.hero-lead{font-weight:700;color:var(--white);margin-bottom:16px}
+.hero-trust{display:flex;flex-wrap:wrap;align-items:stretch;gap:14px;margin-top:22px}
 .badge-g{text-decoration:none;transition:border-color .2s}
 .badge-g:hover{border-color:rgba(255,255,255,.35)}
 
@@ -172,8 +180,6 @@
 .fc-who b{display:block;font-weight:700}
 .fc-who small{display:block;font-size:1em;font-weight:500;color:var(--ink-3)}
 
-/* the showreel, on the empty ocean south-west of South America */
-.globe-foot{position:absolute;left:2%;top:80%;z-index:2}
 .reel{
   position:relative;display:flex;align-items:center;gap:14px;padding:8px 18px 8px 8px;text-align:left;
   background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.15);border-radius:14px;color:var(--white);
@@ -182,12 +188,12 @@
   transition:border-color .2s,background .2s;
 }
 .reel:hover{border-color:rgba(0,219,152,.6);background:rgba(255,255,255,.13)}
-.reel-clip{width:150px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#111;display:block}
+.reel-clip{width:112px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#111;display:block}
 .reel-play{
-  position:absolute;left:8px;top:8px;width:150px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;
+  position:absolute;left:8px;top:8px;width:112px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;
   border-radius:8px;background:linear-gradient(0deg,rgba(0,0,0,.35),rgba(0,0,0,.05));
 }
-.reel-play svg{width:38px;height:38px;padding:9px;border-radius:50%;background:var(--green);color:var(--black);box-shadow:0 8px 20px -6px rgba(0,0,0,.7);transition:transform .25s var(--ease)}
+.reel-play svg{width:32px;height:32px;padding:8px;border-radius:50%;background:var(--green);color:var(--black);box-shadow:0 8px 20px -6px rgba(0,0,0,.7);transition:transform .25s var(--ease)}
 .reel:hover .reel-play svg{transform:scale(1.1)}
 .reel-label b{display:block;font-family:var(--action);font-weight:600;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.1}
 .reel-label small{display:block;font-size:.74rem;font-weight:600;color:var(--on-dark-3);margin-top:3px}
@@ -210,7 +216,13 @@
   .fc-stat{font-size:.62rem}
   .fc-stat b{font-size:1.3rem}
   .fc-who{font-size:.57rem;padding-top:6px}
-  .reel-clip,.reel-play{width:120px}
+}
+
+/* ---------- tablets and phones: one column, headline over the offer ---------- */
+@media (max-width:1100px){
+  .hero-head{grid-template-columns:1fr;gap:20px}
+  .hero-head h1{text-align:left;padding:0 0 0 18px;border-right:0;border-left:2px solid var(--green);margin:0}
+  .hero-side{max-width:640px}
 }
 
 /* ---------- tablets and phones: the cards leave the map ---------- */
@@ -239,12 +251,11 @@
   .fc-stat{font-size:.72rem}
   .fc-stat b{font-size:1.5rem}
   .fc-who{font-size:.64rem;margin-top:auto}
-  .globe-foot{position:static;display:flex;justify-content:center;padding:6px var(--gutter) 0}
 }
 @media (max-width:640px){
   .hero-head h1{font-size:clamp(1.65rem,7vw,2.1rem)}
   .hero-head .hero-actions{flex-direction:column;align-items:stretch}
   .hero-head .hero-actions .btn{width:100%}
-  .reel{width:100%}
+  .hero-trust > *{flex:1 1 100%}
 }
 @media (prefers-reduced-motion:reduce){.pin{animation:none}}

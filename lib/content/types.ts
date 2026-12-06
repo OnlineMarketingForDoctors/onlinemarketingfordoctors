@@ -82,6 +82,9 @@ export type MapCard = {
 /** Sanity: `homePage` singleton, hero fields. */
 export type HomeHero = {
   heading: string;
+  subheading: string;
+  /** A short line that leads into the buttons. */
+  ctaLead: string;
   primaryCta: { label: string; href: string };
   secondaryCta: { label: string; href: string };
   cards: MapCard[];

@@ -5,11 +5,10 @@ import { useEffect, useMemo, useRef } from "react";
 import type { CSSProperties } from "react";
 import type { HomeHero } from "@/lib/content";
 import { mapPosition } from "@/lib/map";
-import { Showreel } from "../Showreel";
 
-type Props = Pick<HomeHero, "cards" | "extraPins" | "showreel">;
+type Props = Pick<HomeHero, "cards" | "extraPins">;
 
-export function WorldMap({ cards, extraPins, showreel }: Props) {
+export function WorldMap({ cards, extraPins }: Props) {
   const mapRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
 
@@ -73,7 +72,7 @@ export function WorldMap({ cards, extraPins, showreel }: Props) {
   }, [cards]);
 
   return (
-    <div className="globe rv" style={{ "--d": ".1s" } as CSSProperties} role="group" aria-label="Clients we work with around the world, and their results">
+    <div className="globe rv" style={{ "--d": ".45s" } as CSSProperties} role="group" aria-label="Clients we work with around the world, and their results">
       <div className="globe-map" ref={mapRef}>
         <Image className="globe-img" src="/assets/world-map.svg" alt="" width={1000} height={389} priority unoptimized />
         <svg className="tethers" ref={svgRef} aria-hidden="true">
@@ -133,12 +132,6 @@ export function WorldMap({ cards, extraPins, showreel }: Props) {
             );
           })}
         </ul>
-
-        {/* the showreel sits on the empty ocean south-west of South America on
-            desktop, and under the cards on phones */}
-        <div className="globe-foot">
-          <Showreel {...showreel} />
-        </div>
       </div>
     </div>
   );
