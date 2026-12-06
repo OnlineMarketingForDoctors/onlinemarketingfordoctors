@@ -1,0 +1,189 @@
+URL: https://onlinemarketingfordoctors.com/web-design-for-orthopaedic-surgeons/
+TITLE: 7-Step Patient Generating Website Formula For Orthopaedic Surgeons
+META: Boost your online presence as an orthopaedic surgeon with expert web design services. Attract more patients and stand out in the digital world. Learn more!
+
+# A high-converting website for orthopaedic surgeons that generates MORE PATIENT bookings within the first 14 days
+
+Learn How
+
+"Online Marketing For Doctors provides an excellent professional web development service for doctors. They made an extra effort with all aspects of the website and I would thoroughly recommend them to any medical professional looking to create an impactful web presence."
+
+Dr Siva Chandrasekaran / Orthopaedic Surgeon
+
+![Dr Siva Chandrasekaran Orthopedic Surgeon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2081%2081'%3E%3C/svg%3E)
+
+### DO YOU WANT A WEBSITE THAT:
+
+#### Positions 1
+
+Positions you as the expert in your field.
+
+#### Sets up 2
+
+Sets you up as the favourite choice for your referring doctors .
+
+#### Engages 3
+
+Most importantly, engages with your prospects and converts them into patients.
+
+1. Positions you as the expert in your field.
+
+2. Sets you up as the favourite choice for your referring doctors .
+
+3. Most importantly, engages with your prospects and converts them into patients.
+
+## Introducing... OUR SIGNATURE 7-STEP PATIENT GENERATING WEBSITE FORMULA FOR ORTHOPAEDIC SURGEONS
+
+After helping dozens of practices, we know what a game-changer a website can be for an orthopaedic practice like yours. Our years of experience have given us the insights and knowledge on how to build a unique website creation system that we call our The 7-Step Patient Generating Website Formula.
+
+It is our proprietary process for designing and building a powerful website for orthopaedic practices with the ultimate goal of establishing an online reputation of excellence, and generating you more patients.
+
+### HOW DOES THIS WEBSITE FORMULA HELP YOU?
+
+![web design for orthopaedic surgeons](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20160%20120'%3E%3C/svg%3E)
+
+#### You work with a specialist, not a generalist
+
+Unlike other web designers who don't have experience in designing websites for orthopaedic surgeons, we specialise in designing and building websites for orthopaedic surgeons that position you as the expert in your industry, setting you apart from other surgeons and generating you more patient bookings.
+
+![web development for orthopaedic surgeons](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20160%20120'%3E%3C/svg%3E)
+
+#### Saving you a LOT of time
+
+We have developed a design process that requires your minimum involvement; only 3 hours for the whole project! Imagine how much time you would save by working with a specialist like us versus a generalist that would take you upwards of 20 hours going back and forth requiring an endless trail of comments and feedback from you. If your hourly surgical rate is $1,000, just imagine the $17,000 you could save by working with us.
+
+![best web design template for orthopaedic surgeons](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20160%20120'%3E%3C/svg%3E)
+
+#### A website that generates MORE PATIENT bookings for you
+
+You will have a website that generates more visibility on Google search results, more quality traffic and patient enquiries (at least 20% more!)
+
+#### You don't have to wait for months to get your website launched
+
+Using our 7-Step Patient Generating Website Formula, we will get your website up and running in 20 business days without long delays and seemingly endless trails of back and forth comments.
+
+On top of that, we guarantee that you will get 10 new consults within the first 45 days after the website is launched.
+
+Sounds good, let me know how much does it cost?
+
+It also comes with 90 days money-back guarantee!
+
+![money-back guarantee](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3C/svg%3E)
+
+### SEE THE BEFORE & AFTER RESULTS
+
+![Increased Number of Enquiries For Crown Clinic](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20576'%3E%3C/svg%3E)
+
+![6 month result for Crown Clinic from march to aug 2020](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20576'%3E%3C/svg%3E)
+
+![Traffic Conversion Performance Over The Last 6 Months](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20576'%3E%3C/svg%3E)
+
+![Reduced Bounced Rate Increased Conversion Rate For Crown Clinic](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20576'%3E%3C/svg%3E)
+
+#### W e Don’t Offer a Cookie-Cutter Website Solution, and Here’s Why:
+
+Simply put, every orthopaedic practice is different. You might just be starting out or you are an established practice that needs a new website to serve different purposes, or your branding is different and you want something that reflects your brand, imagery and target market.
+
+And because of this, we design custom website solutions to help you achieve your goal; whether it is to attract more patients or to be set apart from other surgeons and position you as the choice NOT just a choice for your patients and referring doctors.
+
+### ALL IN ONE PACKAGE FOR YOU
+
+![best web design template for orthopaedic surgeons](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20619%20621'%3E%3C/svg%3E)
+
+The Online Marketing For Doctors team will take care of the following items to make sure the website is done on time with our one-stop-shop website design and promotion solution. Here is what we can do for you:
+
+- Orthopaedic surgery SEO optimised content written by our well-trained medical writers
+
+- Professional photography, videos and branded social media presence
+
+- Our signature High-Performance SEO campaign to get you to the top spots of Google maps and organic search results
+
+- A high-converting Google ads campaign that can generate new patient bookings in as little as 2 weeks
+
+- Patient generating marketing funnels such as ebooks, webinars, and video funnels that position you as the expert in your field, generating you more enquiries .
+
+Ok, sounds good, let’s talk
+
+### ADDITIONAL SECOND-TO-NONE BENEFITS
+
+#### Dedicated Teams
+
+Depending on the marketing strategy chosen for your practice, you’ll have anywhere from 3-7 specialists working for your practice.
+
+#### You Own Everything, Forever
+
+No hostage holding here. Websites, content, software… everything we create to help you grow your practice is yours forever, even if we part ways.
+
+#### Everything In-House
+
+The work we do to help you market your practice is hand-crafted in our own offices using our own proprietary web design process. We don’t outsource our work, keeping everything in house to deliver our high-quality service offerings.
+
+#### Flexible Working Hours
+
+We understand that you can be quite busy during regular business hours. Our team can accommodate meetings and calls outside of normal business hours if that is better for you. We will work towards a schedule that fits you!
+
+#### 10 Years Experience in Medical Marketing
+
+We’ve called the fierce competitive landscape of elective medicine home for the last ten years. We know your industry. We know your patients. Collective experience in medical marketing = 85+ years.
+
+#### Easy Onboarding Effortless Transition
+
+To ensure an effortless transition, we developed a 1-week onboarding program for all new clients, complete with call agendas, discovery exercises and expected timelines. We get you up and running fast.
+
+Ok, I’m ready, let’s talk
+
+## SEE Similar Work EXAMPLES
+
+#### Dr Adrian Low
+
+- Website Features: Responsive Design, Custom Graphics, SEO-Optimised Orthopaedic Patient Education Content, Conversion Optimisation, Social Media Integration
+
+- Best Compatibility: Desktop, Tablet, Mobile
+
+![best web design template for orthopaedic surgeons](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20467%20353'%3E%3C/svg%3E)
+
+![web development for orthopaedic surgeons](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20467%20353'%3E%3C/svg%3E)
+
+#### Melbourne Orthopaedic and Trauma Institute
+
+#### Mid North Cost Hip & Knee
+
+![web design for orthopaedic surgeons](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20467%20353'%3E%3C/svg%3E)
+
+###### IF YOU WANT TO DIVE DEEPER INTO OUR WORLD, THESE LINKS LEAD THE WAY
+
+#### HOW WE ROLL
+
+#### INCREDIBLE RESOURCES
+
+#### LISTEN TO OMD PODCASTS
+
+SPOTS FOR December ARE ALMOST GONE!
+
+#### FREE 30-MINUTE STRATEGY SESSION
+
+Get your 100% FREE no-obligation 30-Minute Strategy Session Call ($500 Value) and we’ll show you our 7-step marketing system framework that help other clinics double their new patients enquiries in less than 12 months.
+
+![dr hodgkinson](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2080%2080'%3E%3C/svg%3E)
+
+“The number of requests for consultations is at least doubled from the last 5 months, which is very good sign. I’ve enjoyed working with both principles.”
+
+Dr Darryl Hodgkinson M.B. B.S. (Honors II) F.R.C.S (C), F.A.C.S. , F.A.C.C.S. Plastic Surgeon Owner of Double Bay Day Surgery
+
+#### What to expect during your one-on-one?
+
+![Current Digital Marketing Website Audit](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20120%20120'%3E%3C/svg%3E)
+
+Current Digital Marketing / Website Audit
+
+![New Patient Generation Blueprint](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20120%20120'%3E%3C/svg%3E)
+
+New Patient Generation Blueprint
+
+![Competitor Insights](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20120%20120'%3E%3C/svg%3E)
+
+Competitor Insights
+
+![Expectation Timeline and Exact Pricing](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20120%20120'%3E%3C/svg%3E)
+
+Expectation Timeline & Exact Pricing

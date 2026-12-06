@@ -1,0 +1,11 @@
+URL: https://onlinemarketingfordoctors.com/quiz-how-good-is-your-website/
+TITLE: Quiz: How Good Is Your Website? | Online Marketing For Doctors
+META: Take our 2-minute website quiz to see how well your medical clinic website is performing and get a comprehensive audit with insights to improve results.
+
+![logo omd](https://onlinemarketingfordoctors.com/wp-content/uploads/2022/12/logo-omd-dark.svg)
+
+## How Good Is Your Website?
+
+This quiz will provide you with an idea of how well your website is currently performing. Please take a 2-minute quiz with your information, and we’ll follow up with a comprehensive audit of your website.
+
+Let’s get started!
