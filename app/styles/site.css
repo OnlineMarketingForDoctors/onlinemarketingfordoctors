@@ -1,7 +1,13 @@
 /* ==========================================================================
    OMD site: header mega menu and the homepage world hero.
-   Builds on style.css (the landing-page base system).
+   Builds on base.css (the landing-page base system).
    ========================================================================== */
+
+/* fonts, self-hosted (preloaded in app/layout.tsx) */
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/montserrat-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/montserrat-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500 600;font-display:swap;src:url(/assets/fonts/oswald-500-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500 600;font-display:swap;src:url(/assets/fonts/oswald-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 
 .skip{position:absolute;left:12px;top:-60px;z-index:300;background:var(--green);color:var(--black);padding:10px 16px;border-radius:6px;font-weight:700;text-decoration:none}
 .skip:focus{top:12px}
@@ -37,10 +43,7 @@
 .mnav-item:has(.mpanel-wide){position:static}
 .mpanel-wide{left:50%;transform:translateX(-50%);width:min(1120px,calc(100vw - 2*var(--gutter)));padding:28px 32px 30px}
 
-.mcols{display:grid;gap:28px 36px}
-.mcols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.mcols-4{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,.9fr)}
-.mcols-more{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr) minmax(0,.8fr)}
+.mcols{display:grid;gap:28px 36px;grid-template-columns:var(--tracks)}
 .mhead{
   margin:0 0 8px;font-family:var(--action);font-weight:500;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
   color:var(--green);
@@ -66,12 +69,12 @@
 .mfeature-t{font-size:.92rem;font-weight:600;line-height:1.35}
 .mfeature-cta{font-family:var(--action);font-weight:600;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
 
-.mlocs dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:.8rem;line-height:1.45}
+.mlocs dl{margin:0;display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:8px 14px;font-size:.8rem;line-height:1.45}
+.mloc{display:contents}
 .mlocs dt{font-weight:700;color:var(--white)}
 .mlocs dt a{text-decoration:none}
 .mlocs dd{margin:0;color:var(--on-dark-2)}
 .mlocs dd a{text-decoration:none;white-space:nowrap}
-.mlocs dd a + a::before{content:", ";color:var(--on-dark-3)}
 .mlocs a:hover{color:var(--green)}
 
 /* header layout: logo, menu, phone and booking */

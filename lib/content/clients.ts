@@ -1,0 +1,115 @@
+import type { ClientResult } from "./types";
+
+/*
+ * Client results, from the old site's case studies, success stories and the
+ * landing pages. Where the two disagree the landing-page figure is used:
+ *  - British Face Clinic ROI: 5.8x on the LPs, 5.08 on the old site
+ *  - Breast and Body Clinic: 706% on the LPs, 618% on the old site
+ */
+export const clients: Record<string, ClientResult> = {
+  zacco: {
+    _id: "zacco",
+    doctor: "Dr Arthur Zacco",
+    clinic: "AZ Hair Restoration",
+    city: "Raleigh",
+    country: "USA",
+    location: { lat: 35.78, lng: -78.64 },
+    headshot: "/assets/headshots/arthur-zacco.webp",
+    highlight: { _type: "stat", value: "Top 3", label: "on Google Maps for hair transplant Raleigh, and named by ChatGPT" },
+  },
+  palacio: {
+    _id: "palacio",
+    doctor: "Galo Palacio",
+    clinic: "Night Lite Pediatrics",
+    city: "Florida",
+    country: "USA",
+    location: { lat: 28.54, lng: -81.38 },
+    headshot: "/assets/headshots/galo-palacio.webp",
+    highlight: {
+      _type: "quote",
+      text: "The partnership with OMD helps us grow our practice in a way that we couldn't with other companies.",
+    },
+  },
+  alfie: {
+    _id: "alfie",
+    doctor: "Mr Hazem Alfie",
+    clinic: "Delta Clinics",
+    city: "London",
+    country: "UK",
+    location: { lat: 51.51, lng: -0.13 },
+    headshot: "/assets/headshots/hazem-alfie.webp",
+    highlight: { _type: "stat", value: "730%", label: "more patient enquiries in 8 months" },
+  },
+  siddiqui: {
+    _id: "siddiqui",
+    doctor: "Mr Aftab Siddiqui",
+    clinic: "Breast and Body Clinic",
+    city: "Manchester",
+    country: "UK",
+    location: { lat: 53.48, lng: -2.24 },
+    headshot: "/assets/headshots/aftab-siddiqui.webp",
+    highlight: { _type: "stat", value: "706%", label: "more patient enquiries in 18 months" },
+  },
+  supriya: {
+    _id: "supriya",
+    doctor: "Mr Mrinal Supriya",
+    clinic: "British Face Clinic",
+    city: "London",
+    country: "UK",
+    location: { lat: 51.51, lng: -0.13 },
+    headshot: "/assets/headshots/mrinal-supriya.webp",
+    highlight: { _type: "stat", value: "5.8x", label: "return on investment in 12 months" },
+  },
+  vekris: {
+    _id: "vekris",
+    doctor: "Dr Vekris",
+    clinic: "Advanced Hair Clinics",
+    city: "Athens",
+    country: "Greece",
+    location: { lat: 37.98, lng: 23.73 },
+    headshot: "/assets/headshots/vekris.webp",
+    // PLACEHOLDER: result and first name to be confirmed by OMD
+    highlight: { _type: "stat", value: "XX%", label: "more hair transplant enquiries in XX months" },
+    placeholder: true,
+  },
+  mehta: {
+    _id: "mehta",
+    doctor: "Dr Malay Mehta",
+    clinic: "Malay Mehta Aesthetic Clinic",
+    city: "Mumbai",
+    country: "India",
+    location: { lat: 19.08, lng: 72.88 },
+    headshot: "/assets/headshots/malay-mehta.webp",
+    highlight: { _type: "stat", value: "15 to 55", label: "hair transplant cases a month" },
+  },
+  nadin: {
+    _id: "nadin",
+    doctor: "James Nadin",
+    clinic: "The Crown Clinic",
+    city: "Sydney",
+    country: "Australia",
+    location: { lat: -33.87, lng: 151.21 },
+    headshot: "/assets/headshots/james-nadin.webp",
+    highlight: { _type: "stat", value: "300%", label: "more new patients in 6 months" },
+  },
+  mcconnell: {
+    _id: "mcconnell",
+    doctor: "Dr Ryan McConnell",
+    clinic: "Vein Doctors",
+    city: "Sydney",
+    country: "Australia",
+    location: { lat: -33.87, lng: 151.21 },
+    headshot: "/assets/headshots/ryan-mcconnell.webp",
+    highlight: { _type: "stat", value: "113%", label: "more patient bookings in 12 months" },
+  },
+  atlantis: {
+    _id: "atlantis",
+    doctor: "Dr Vikram Jayaprakash",
+    clinic: "Atlantis Medical",
+    city: "Melbourne",
+    country: "Australia",
+    location: { lat: -37.81, lng: 144.96 },
+    headshot: "/assets/headshots/atlantis-medical.webp",
+    highlight: { _type: "stat", value: "3 months", label: "fully booked ahead, for the first time in four years" },
+  },
+};
