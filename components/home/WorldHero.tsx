@@ -27,15 +27,11 @@ export function WorldHero({ hero, settings }: { hero: HomeHero; settings: SiteSe
           <p className="hero-lead rv" style={delay(".25s")}>
             {hero.ctaLead}
           </p>
-          <div className="hero-actions rv" style={delay(".3s")}>
+          {/* the button and the rating stack on the left; the film fills their height on the right */}
+          <div className="hero-cta rv" style={delay(".3s")}>
             <Link className="btn btn-green btn-lg" href={hero.primaryCta.href}>
               {hero.primaryCta.label}
             </Link>
-            <a className="btn btn-ghost btn-lg" href={hero.secondaryCta.href}>
-              {hero.secondaryCta.label}
-            </a>
-          </div>
-          <div className="hero-trust rv" style={delay(".4s")}>
             <Link className="badge badge-g" href={googleRating.href}>
               <Image className="g" src="/assets/brand/google-g.webp" alt="" width={34} height={34} />
               <span>

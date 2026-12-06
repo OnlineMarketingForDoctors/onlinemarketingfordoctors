@@ -86,7 +86,6 @@ export type HomeHero = {
   /** A short line that leads into the buttons. */
   ctaLead: string;
   primaryCta: { label: string; href: string };
-  secondaryCta: { label: string; href: string };
   cards: MapCard[];
   extraPins: MapPin[];
   showreel: { preview: string; film: string; poster: string; title: string; caption: string };

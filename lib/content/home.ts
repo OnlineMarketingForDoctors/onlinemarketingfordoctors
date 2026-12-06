@@ -8,7 +8,6 @@ export const homeHero: HomeHero = {
     "We help clinics attract and convert more qualified patients through a proven, data-driven marketing system – with clear tracking from enquiry to booked procedures, so you can see what is driving real growth.",
   ctaLead: "Find out if our system is the right fit for your clinic.",
   primaryCta: { label: "Book a strategy call", href: "/discovery-call-booking/" },
-  secondaryCta: { label: "Learn more", href: "#more" },
   // Cards sit over oceans and empty land, clear of the pins they point to.
   cards: [
     { client: clients.zacco, x: 1, y: 2, rot: -2, dur: 12, delay: -2 },
