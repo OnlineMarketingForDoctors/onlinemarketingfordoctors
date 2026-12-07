@@ -275,9 +275,9 @@ export const homePage: HomePage = {
     guests: [
       img("stories/hodgkinson.webp", "Steven Tait and Huyen Truong with plastic surgeon Dr Darryl Hodgkinson", 1200, 783),
       img("stories/nadin.webp", "Huyen Truong and Steven Tait with James Nadin, CEO of Crown Clinic", 1200, 783),
+      img("stories/huyen-naveen.webp", "Huyen Truong in a strategy meeting with plastic surgeon Dr Naveen Somia", 780, 780),
       img("stories/attalla.webp", "Steven Tait and Huyen Truong with cosmetic surgeon Dr Mark Attalla of Chelsea Cosmetics", 1200, 675),
       img("stories/yunaev.webp", "Huyen Truong with cosmetic surgeon Dr Michael Yunaev of Breast & Body Clinic", 1200, 675),
-      img("stories/naveen.webp", "Huyen Truong working with plastic surgeon Dr Naveen Somia", 1200, 986),
     ],
     phone: img("podcast-phone.webp", "The Online Marketing For Doctors podcast playing on a phone", 360, 760),
   },

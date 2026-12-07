@@ -373,8 +373,8 @@
 .pc-mosaic img{width:100%;height:100%;object-fit:cover;transition:scale .5s var(--ease)}
 .pc-mosaic li:hover img{scale:1.05}
 /* square crops of wide photos: keep the two people in frame */
-.pc-mosaic li:nth-child(3) img{object-position:0% 50%}
-.pc-mosaic li:nth-child(4) img{object-position:8% 50%}
+.pc-mosaic li:nth-child(4) img{object-position:0% 50%}
+.pc-mosaic li:nth-child(5) img{object-position:4% 50%}
 .pc-phone{position:absolute;right:0;top:20%;width:25%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35));animation:float 9s ease-in-out infinite}
 .pc-kicker{display:flex;align-items:center;gap:10px;font-family:var(--action);letter-spacing:.12em;text-transform:uppercase;color:var(--green-ink);margin-bottom:12px}
 .pc-wave{display:flex;gap:3px;align-items:center;height:20px}
