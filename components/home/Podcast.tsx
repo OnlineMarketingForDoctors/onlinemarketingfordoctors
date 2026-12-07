@@ -4,7 +4,7 @@ import type { HomePodcast } from "@/lib/content";
 import { ArrowIcon, PlayIcon } from "../icons";
 import { delay } from "./delay";
 
-/* A mosaic of clients from the success stories, with the phone and a studio still floating over it. */
+/* A mosaic of clients from the success stories, with the phone floating over it. */
 export function Podcast({ data }: { data: HomePodcast }) {
   return (
     <section className="pc" aria-labelledby="pc-h">
@@ -17,9 +17,6 @@ export function Podcast({ data }: { data: HomePodcast }) {
               </li>
             ))}
           </ul>
-          <div className="pc-studio rv" style={delay(".2s")}>
-            <Image src={data.studio.src} alt={data.studio.alt} width={data.studio.width} height={data.studio.height} sizes="220px" />
-          </div>
           <div className="pc-phone rv" style={delay(".3s")}>
             <Image src={data.phone.src} alt={data.phone.alt} width={data.phone.width} height={data.phone.height} sizes="200px" />
           </div>

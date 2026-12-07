@@ -280,7 +280,6 @@ export const homePage: HomePage = {
       img("stories/naveen.webp", "Huyen Truong working with plastic surgeon Dr Naveen Somia", 1200, 986),
     ],
     phone: img("podcast-phone.webp", "The Online Marketing For Doctors podcast playing on a phone", 360, 760),
-    studio: img("podcast-studio.webp", "Two hosts recording a podcast episode in a studio", 1000, 1000),
   },
 
   start: {

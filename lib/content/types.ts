@@ -176,7 +176,7 @@ export type HomeFounders = {
   stat: { value: string; label: string };
 };
 
-export type HomePodcast = { kicker: string; heading: string; body: string; cta: Cta; guests: Img[]; phone: Img; studio: Img };
+export type HomePodcast = { kicker: string; heading: string; body: string; cta: Cta; guests: Img[]; phone: Img };
 
 export type HomeStart = { heading: string; subheading: string; body: string; cta: Cta; images: Img[] };
 
