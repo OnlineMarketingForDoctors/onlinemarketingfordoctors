@@ -154,14 +154,14 @@
 .lr-photo:nth-child(2){--fx:30%;--fy:-6%;--fr:7deg;z-index:2}
 .lr-photo:nth-child(3){--fx:-26%;--fy:34%;--fr:5deg;z-index:3}
 .lr-photo:nth-child(4){--fx:24%;--fy:42%;--fr:-6deg;z-index:4}
-.lr-photo{translate:calc(var(--fx) * .9) calc(var(--fy) * .9);rotate:var(--fr)}
+.lr-photo{translate:calc(var(--fx) * var(--k,.9)) calc(var(--fy) * var(--k,.9));rotate:var(--fr)}
 @supports (animation-timeline:view()){
   .lr-photo{animation:fan linear both;animation-timeline:--letter;animation-range:entry 30% cover 45%}
   .lr{view-timeline-name:--letter}
 }
 @keyframes fan{
   from{translate:0 0;rotate:var(--r)}
-  to{translate:calc(var(--fx) * .9) calc(var(--fy) * .9);rotate:var(--fr)}
+  to{translate:calc(var(--fx) * var(--k,.9)) calc(var(--fy) * var(--k,.9));rotate:var(--fr)}
 }
 @media (prefers-reduced-motion:reduce){.lr-photo{animation:none}}
 
@@ -591,8 +591,21 @@
 }
 
 @media (max-width:640px){
-  .pa-grid,.lo-grid,.ig-grid{grid-template-columns:1fr}
-  .pa-card:nth-child(2),.ig-card:nth-child(even){margin-top:0}
+  /* phones: no dead black band between the logo strip and the Global section */
+  .fx{padding-bottom:20px}
+  /* phones: bigger photos in the letter stack, fanned less so they stay on screen */
+  .lr{padding-top:44px}
+  .lr-side{aspect-ratio:1/1.02}
+  .lr-photo{--k:.5;width:64%;left:18%;top:5%}
+  .gl-in{padding-top:clamp(120px,34vw,170px)}
+  .gl::before{background:linear-gradient(180deg,#000 0%,rgba(0,0,0,.05) 18%,rgba(0,0,0,.15) 45%,rgba(0,0,0,.85) 88%,#000 100%),linear-gradient(90deg,rgba(0,0,0,.6),rgba(0,0,0,0) 70%)}
+  .pa-grid,.lo-grid{grid-template-columns:1fr}
+  .pa-card:nth-child(2){margin-top:0}
+  /* phones: the Instagram posts become a swipeable slider */
+  .ig-grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;align-items:flex-start;margin-inline:calc(50% - 50vw);padding:4px var(--gutter) 22px;scroll-padding-inline:var(--gutter);scrollbar-width:none}
+  .ig-grid::-webkit-scrollbar{display:none}
+  .ig-card.rv{opacity:1;transform:none}
+  .ig-card,.ig-card:nth-child(even){flex:0 0 80%;margin-top:0;scroll-snap-align:start}
   .pa-img img{aspect-ratio:4/5}
   .lo-card{aspect-ratio:4/3.3}
   .lr-wants li{font-size:.9rem}
