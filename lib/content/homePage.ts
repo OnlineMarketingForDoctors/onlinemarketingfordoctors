@@ -289,7 +289,7 @@ export const homePage: HomePage = {
     cta: { label: "Book a discovery call", href: BOOK },
     images: [
       img("team-london.webp", "The Online Marketing For Doctors team in London", 560, 420),
-      img("surgeon-v2.webp", "A smiling surgeon holding a tablet in the hallway of a modern clinic", 1200, 1600),
+      img("surgeon-v3.webp", "A smiling surgeon holding a tablet in the hallway of a modern clinic", 1200, 1600),
       img("team-baaps.webp", "The OMD team at the BAAPS conference stand", 560, 315),
     ],
   },
