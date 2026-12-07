@@ -148,9 +148,9 @@
   grid-template-rows:var(--row) var(--row);gap:var(--gap);
 }
 .hero-cta > .btn{height:100%}
-/* no frame: the rating reads as a line of proof under the button, not a second button */
+/* no frame, centred under the button: a line of proof, not a second button */
 .hero-cta .badge-g{
-  min-height:0;height:100%;padding:0 0 0 2px;
+  min-height:0;height:100%;padding:0;justify-content:center;
   background:none;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;
 }
 .hero-cta .reel{grid-column:2;grid-row:1 / span 2}
