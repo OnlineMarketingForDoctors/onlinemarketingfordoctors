@@ -450,10 +450,10 @@ export const homePage: HomePage = {
     cta: { label: "Book my free session", href: BOOK },
     testimonial: {
       quote:
-        "We’ve seen a significant increase in our website traffic by over 200%, we’ve gone from having 12 enquiries to anywhere from 50 to 100 enquiries in a month, while consistently filling our list times at the hospital.",
-      name: "Dr Michael Yunaev",
-      role: "Cosmetic Surgeon, Breast & Body Clinic",
-      photo: img("dr-yunaev.webp", "Dr Michael Yunaev", 160, 160),
+        "We have been working exclusively with Online Marketing For Doctors for the last eight months, we have seen amazing results with them. They are hands on, they are very approachable and they are very able to do what they promise. They have been delivering what we have agreed on before the start. I have seen an increase of almost 730% in the total number of leads or inquiries that come to the clinic, and this also reflects on the total number of patients that I see for consultations.",
+      name: "Mr. Hazem Alfie",
+      role: "Consultant Plastic Surgeon, Delta Clinics, London UK",
+      photo: img("mr-hazem-alfie.webp", "Mr. Hazem Alfie", 160, 160),
     },
     expectHeading: "What to expect during your one-on-one?",
     expect: [
