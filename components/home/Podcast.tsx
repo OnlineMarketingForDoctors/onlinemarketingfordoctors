@@ -4,15 +4,19 @@ import type { HomePodcast } from "@/lib/content";
 import { ArrowIcon, PlayIcon } from "../icons";
 import { delay } from "./delay";
 
-/* The guest collage, with the phone and a studio still floating over it. */
+/* A mosaic of clients from the success stories, with the phone and a studio still floating over it. */
 export function Podcast({ data }: { data: HomePodcast }) {
   return (
     <section className="pc" aria-labelledby="pc-h">
       <div className="wrap pc-grid">
         <div className="pc-visual">
-          <div className="pc-collage rv">
-            <Image src={data.collage.src} alt={data.collage.alt} width={data.collage.width} height={data.collage.height} sizes="(max-width: 900px) 92vw, 680px" />
-          </div>
+          <ul className="pc-mosaic rv">
+            {data.guests.map((g) => (
+              <li key={g.src}>
+                <Image src={g.src} alt={g.alt} width={g.width} height={g.height} sizes="(max-width: 900px) 46vw, 340px" />
+              </li>
+            ))}
+          </ul>
           <div className="pc-studio rv" style={delay(".2s")}>
             <Image src={data.studio.src} alt={data.studio.alt} width={data.studio.width} height={data.studio.height} sizes="220px" />
           </div>

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { CSSProperties } from "react";
+import { PhotoGallery } from "./PhotoGallery";
 import type { HomeLetter } from "@/lib/content";
 import { Paras } from "../RichText";
 
@@ -10,14 +11,8 @@ export function Letter({ data }: { data: HomeLetter }) {
   return (
     <section className="lr" aria-labelledby="lr-h">
       <div className="wrap lr-grid">
-        <div className="lr-side" aria-hidden="true">
-          <div className="lr-stack">
-            {data.photos.map((p, i) => (
-              <figure className="lr-photo" key={p.src} style={{ "--i": i } as CSSProperties}>
-                <Image src={p.src} alt="" width={p.width} height={p.height} sizes="(max-width: 900px) 45vw, 300px" />
-              </figure>
-            ))}
-          </div>
+        <div className="lr-side">
+          <PhotoGallery photos={data.photos} />
         </div>
 
         <div className="lr-letter">

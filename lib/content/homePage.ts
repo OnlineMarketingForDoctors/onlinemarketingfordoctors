@@ -2,7 +2,7 @@ import type { HomePage, Img, LogoItem } from "./types";
 
 const A = "/assets/home";
 const img = (file: string, alt: string, width: number, height: number): Img => ({ src: `${A}/${file}`, alt, width, height });
-const logo = (dir: "media" | "clients", file: string, name: string, width: number, height: number): LogoItem => ({
+const logo = (dir: "media" | "media-white" | "clients", file: string, name: string, width: number, height: number): LogoItem => ({
   name,
   src: `${A}/logos/${dir}/${file}`,
   width,
@@ -15,21 +15,21 @@ export const homePage: HomePage = {
   featured: {
     heading: "As featured in",
     logos: [
-      logo("media", "london-insider.webp", "London Insider", 400, 47),
-      logo("media", "daily-mail-uk.webp", "Daily Mail", 220, 80),
-      logo("media", "forbes.webp", "Forbes", 220, 80),
-      logo("media", "entrepreneur.webp", "Entrepreneur", 220, 80),
-      logo("media", "Herald-Sun.webp", "Herald Sun", 400, 65),
-      logo("media", "business-insider.webp", "Business Insider", 220, 80),
-      logo("media", "globe-mail-canada.webp", "The Globe and Mail", 220, 80),
-      logo("media", "smart-company.webp", "SmartCompany", 200, 40),
-      logo("media", "marketing-mag.webp", "Marketing Mag", 220, 80),
-      logo("media", "spe.webp", "Specialist Practice Excellence", 220, 80),
-      logo("media", "thrive-global.webp", "Thrive Global", 220, 80),
-      logo("media", "psp.webp", "Plastic Surgery Practice", 220, 80),
-      logo("media", "new-york-weekly.webp", "New York Weekly", 400, 38),
-      logo("media", "ceo-weekly.webp", "CEO Weekly", 220, 80),
-      logo("media", "mashable.webp", "Mashable", 220, 80),
+      logo("media-white", "london-insider.webp", "London Insider", 394, 40),
+      logo("media-white", "daily-mail-uk.webp", "Daily Mail", 220, 34),
+      logo("media-white", "forbes.webp", "Forbes", 176, 45),
+      logo("media-white", "entrepreneur.webp", "Entrepreneur", 214, 43),
+      logo("media-white", "Herald-Sun.webp", "Herald Sun", 399, 64),
+      logo("media-white", "business-insider.webp", "Business Insider", 158, 55),
+      logo("media-white", "globe-mail-canada.webp", "The Globe and Mail", 80, 80),
+      logo("media-white", "smart-company.webp", "SmartCompany", 200, 26),
+      logo("media-white", "marketing-mag.webp", "Marketing Mag", 220, 52),
+      logo("media-white", "spe.webp", "Specialist Practice Excellence", 220, 57),
+      logo("media-white", "thrive-global.webp", "Thrive Global", 219, 24),
+      logo("media-white", "psp.webp", "Plastic Surgery Practice", 180, 80),
+      logo("media-white", "new-york-weekly.webp", "New York Weekly", 399, 38),
+      logo("media-white", "ceo-weekly.webp", "CEO Weekly", 106, 80),
+      logo("media-white", "mashable.webp", "Mashable", 220, 36),
     ],
   },
 
@@ -104,10 +104,10 @@ export const homePage: HomePage = {
       "Choose your path below and let’s explore what’s possible.",
     ],
     photos: [
-      img("event-4.webp", "The OMD team with clinic owners at a medical marketing conference stand", 780, 846),
-      img("event-1.webp", "Steven Tait and guests at a surgeons' dinner", 780, 846),
-      img("event-2.webp", "The OMD team with clients at an aesthetics event", 780, 846),
-      img("event-3.webp", "Huyen Truong with a plastic surgeon at the ASAPS gala dinner", 780, 846),
+      img("event-4-v2.webp", "Huyen Truong with a plastic surgeon at the ASAPS gala dinner", 1400, 1514),
+      img("event-1-v2.webp", "The OMD team with clinic owners at a medical marketing conference stand", 1400, 1514),
+      img("event-2-v2.webp", "The OMD team with surgeons at a conference dinner", 1400, 1514),
+      img("event-3-v2.webp", "The OMD team with clients at an aesthetics event", 1400, 1514),
     ],
     mood: img("night-doctor.webp", "A clinic owner working late at night, alone at his desk", 1400, 1875),
     next: {
@@ -135,7 +135,7 @@ export const homePage: HomePage = {
         titleBreak: "To Do it for you",
         body: "Let our team handle everything — from patient lead generation to conversion — so your clinic can focus on what matters most: delivering exceptional care.",
         cta: { label: "Book a discovery call", href: BOOK },
-        image: img("hire-us.webp", "OMD strategists working through a clinic's campaign on a laptop", 795, 580),
+        image: img("hire-us-v2.webp", "OMD strategists working through a clinic's campaign on a laptop", 1600, 1133),
       },
       {
         tag: "Do it yourself",
@@ -143,7 +143,7 @@ export const homePage: HomePage = {
         titleBreak: "To Do it Yourself",
         body: "Prefer to take the reins? Access our free books and webinar training to learn the proven systems behind consistent patient growth and streamlined clinic operations.",
         cta: { label: "Access free resources", href: "/resource-centre/" },
-        image: img("learn-how.webp", "Huyen Truong holding the 7 Figure Samurai Sword Sales Guide", 795, 580),
+        image: img("learn-how-v2.webp", "Huyen Truong holding the 7 Figure Samurai Sword Sales Guide", 1600, 1133),
       },
     ],
   },
@@ -151,6 +151,7 @@ export const homePage: HomePage = {
   framework: {
     heading: "Do You Want To Generate More Patients & Have a Consistent Flow of New Patient Bookings?",
     body: "What is the easiest way for your medical clinic to generate more patients? Follow our proven 7 step marketing framework. This simple and cost-effective method has helped many clinics; learn how it can help yours!",
+    numeralLabel: "Steps marketing framework",
     ask: "Want to know how we do it?",
     cta: { label: "Yes, I’d like to see how", href: BOOK },
     image: img("reception.webp", "A busy, bright clinic reception welcoming a new patient", 2400, 1018),
@@ -165,7 +166,7 @@ export const homePage: HomePage = {
       role: "Owner – Vasectomy Australia",
       link: { label: "www.vasectomyaustralia.com.au", href: "https://vasectomyaustralia.com.au" },
     },
-    image: img("clients-say.webp", "Steven Tait and Huyen Truong with a client in his clinic", 1920, 1363),
+    image: img("clients-say-v2.webp", "Steven Tait and Huyen Truong with Dr Geoff Cashion of Vasectomy Australia", 1600, 1315),
   },
 
   faq: {
@@ -271,7 +272,13 @@ export const homePage: HomePage = {
     heading: "The Place To Be To Grow & Scale Profitable Practices",
     body: "The Online Marketing For Doctors podcast show is laser-focused on helping you, the motivated healthcare practitioners, implement clever, effective marketing ideas that you can use to GROW and SCALE your practice into the empire it deserves to be.",
     cta: { label: "Check out the episodes", href: "/podcast/" },
-    collage: img("podcast-guests.webp", "Huyen Truong and Steven Tait with podcast guests, surgeons and clinic owners", 1600, 1133),
+    guests: [
+      img("stories/hodgkinson.webp", "Steven Tait and Huyen Truong with plastic surgeon Dr Darryl Hodgkinson", 1200, 783),
+      img("stories/nadin.webp", "Huyen Truong and Steven Tait with James Nadin, CEO of Crown Clinic", 1200, 783),
+      img("stories/attalla.webp", "Steven Tait and Huyen Truong with cosmetic surgeon Dr Mark Attalla of Chelsea Cosmetics", 1200, 675),
+      img("stories/yunaev.webp", "Huyen Truong with cosmetic surgeon Dr Michael Yunaev of Breast & Body Clinic", 1200, 675),
+      img("stories/naveen.webp", "Huyen Truong working with plastic surgeon Dr Naveen Somia", 1200, 986),
+    ],
     phone: img("podcast-phone.webp", "The Online Marketing For Doctors podcast playing on a phone", 360, 760),
     studio: img("podcast-studio.webp", "Two hosts recording a podcast episode in a studio", 1000, 1000),
   },
@@ -283,7 +290,7 @@ export const homePage: HomePage = {
     cta: { label: "Book a discovery call", href: BOOK },
     images: [
       img("team-london.webp", "The Online Marketing For Doctors team in London", 560, 420),
-      img("surgeon.webp", "A confident surgeon in a busy, modern clinic", 1400, 1875),
+      img("surgeon-v2.webp", "A smiling surgeon holding a tablet in the hallway of a modern clinic", 1200, 1600),
       img("team-baaps.webp", "The OMD team at the BAAPS conference stand", 560, 315),
     ],
   },
@@ -444,10 +451,10 @@ export const homePage: HomePage = {
     cta: { label: "Book my free session", href: BOOK },
     testimonial: {
       quote:
-        "The number of requests for consultations is at least doubled from the last 5 months, which is very good sign. I’ve enjoyed working with both principles.",
-      name: "Dr Darryl Hodgkinson",
-      role: "M.B. B.S. (Honors II) F.R.C.S (C), F.A.C.S., F.A.C.C.S. Plastic Surgeon, Owner of Double Bay Day Surgery",
-      photo: img("dr-hodgkinson.webp", "Dr Darryl Hodgkinson", 80, 80),
+        "We’ve seen a significant increase in our website traffic by over 200%, we’ve gone from having 12 enquiries to anywhere from 50 to 100 enquiries in a month, while consistently filling our list times at the hospital.",
+      name: "Dr Michael Yunaev",
+      role: "Cosmetic Surgeon, Breast & Body Clinic",
+      photo: img("dr-yunaev.webp", "Dr Michael Yunaev", 160, 160),
     },
     expectHeading: "What to expect during your one-on-one?",
     expect: [

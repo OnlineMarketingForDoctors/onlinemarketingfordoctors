@@ -139,6 +139,8 @@ export type HomePaths = { heading: string; intro: string[]; paths: HomePath[] };
 export type HomeFramework = {
   heading: string;
   body: string;
+  /** Words set beside the big outlined 7. */
+  numeralLabel: string;
   ask: string;
   cta: Cta;
   image: Img;
@@ -174,7 +176,7 @@ export type HomeFounders = {
   stat: { value: string; label: string };
 };
 
-export type HomePodcast = { kicker: string; heading: string; body: string; cta: Cta; collage: Img; phone: Img; studio: Img };
+export type HomePodcast = { kicker: string; heading: string; body: string; cta: Cta; guests: Img[]; phone: Img; studio: Img };
 
 export type HomeStart = { heading: string; subheading: string; body: string; cta: Cta; images: Img[] };
 

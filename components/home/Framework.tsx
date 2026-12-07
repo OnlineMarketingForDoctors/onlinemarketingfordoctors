@@ -27,8 +27,9 @@ export function Framework({ data }: { data: HomeFramework }) {
             </Link>
           </div>
         </div>
-        <div className="fw-seven num" aria-hidden="true">
-          7
+        <div className="fw-mark" aria-hidden="true">
+          <span className="fw-seven num">7</span>
+          <span className="fw-label">{data.numeralLabel}</span>
         </div>
       </div>
     </section>

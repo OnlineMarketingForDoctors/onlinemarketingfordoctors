@@ -262,7 +262,14 @@
 @media (max-width:640px){
   .hero-head h1{font-size:clamp(1.65rem,7vw,2.1rem)}
   /* phones: button, rating and film stacked full width */
-  .hero-cta{grid-template-columns:1fr;grid-template-rows:var(--row) var(--row) auto}
-  .hero-cta .reel{grid-column:1;grid-row:auto;aspect-ratio:16/9;height:auto}
+  /* phones: the film moves up under the headline; copy, button and rating follow */
+  .hero-head{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .hero-side,.hero-cta{display:contents}
+  .hero-head h1{margin-bottom:22px}
+  .hero-cta .reel{order:1;width:100%;aspect-ratio:16/9;height:auto;margin-bottom:24px}
+  .hero-sub{order:2}
+  .hero-lead{order:3}
+  .hero-cta > .btn{order:4;height:64px}
+  .hero-cta .badge-g{order:5;height:auto;margin-top:16px}
 }
 @media (prefers-reduced-motion:reduce){.pin{animation:none}}
