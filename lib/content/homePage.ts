@@ -166,7 +166,7 @@ export const homePage: HomePage = {
       role: "Owner – Vasectomy Australia",
       link: { label: "www.vasectomyaustralia.com.au", href: "https://vasectomyaustralia.com.au" },
     },
-    image: img("clients-say-v3.webp", "Steven Tait and Huyen Truong with Dr Geoff Cashion of Vasectomy Australia", 1600, 900),
+    image: img("clients-say-v5.webp", "Steven Tait and Huyen Truong with Dr Geoff Cashion of Vasectomy Australia", 1600, 900),
   },
 
   faq: {
