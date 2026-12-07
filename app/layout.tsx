@@ -1,9 +1,11 @@
 import type { Metadata, Viewport } from "next";
+import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { RevealObserver } from "@/components/RevealObserver";
-import { getNavigation, getSiteSettings } from "@/lib/content";
+import { getFooter, getNavigation, getSiteSettings } from "@/lib/content";
 import "./styles/base.css";
 import "./styles/site.css";
+import "./styles/home.css";
 
 export const metadata: Metadata = {
   title: {
@@ -20,7 +22,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#000000" };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const [navigation, settings] = await Promise.all([getNavigation(), getSiteSettings()]);
+  const [navigation, settings, footer] = await Promise.all([getNavigation(), getSiteSettings(), getFooter()]);
   return (
     <html lang="en">
       <head>
@@ -33,6 +35,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         </a>
         <Header navigation={navigation} settings={settings} />
         <main id="main">{children}</main>
+        <Footer data={footer} settings={settings} />
         <RevealObserver />
       </body>
     </html>

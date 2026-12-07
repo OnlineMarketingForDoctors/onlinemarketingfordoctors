@@ -13,7 +13,9 @@
   only through the async functions in `lib/content/index.ts`, which will become GROQ queries.
   Keep new content in that layer, never hard-coded in components.
 - Styles: `app/styles/base.css` is the design system from the landing pages (omd-lp2);
-  `app/styles/site.css` holds the site's own components. Static files are in `public/assets/`.
+  `app/styles/site.css` holds the site's own components (header, hero); `app/styles/home.css` the
+  homepage sections, each with its own class prefix (`gl-`, `lr-`, `pa-`, …) so nothing collides with
+  base.css or the hero (the hero already uses `.lt`, `.fc`, `.pin`). Static files are in `public/assets/`; homepage images are webp in `public/assets/home/`.
 - `_research/` is the study of the old site, for reference only (not deployed).
 
 ## Search engine indexing

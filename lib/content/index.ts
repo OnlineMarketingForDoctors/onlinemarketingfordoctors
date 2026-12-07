@@ -3,7 +3,9 @@
  * the local data files; with Sanity they become GROQ queries through
  * next-sanity's client, and nothing that calls them has to change.
  */
+import { footer } from "./footer";
 import { homeHero } from "./home";
+import { homePage } from "./homePage";
 import { navigation } from "./navigation";
 import { siteSettings } from "./site";
 
@@ -17,6 +19,14 @@ export async function getNavigation() {
 
 export async function getHomeHero() {
   return homeHero;
+}
+
+export async function getHomePage() {
+  return homePage;
+}
+
+export async function getFooter() {
+  return footer;
 }
 
 export type * from "./types";

@@ -114,7 +114,7 @@ export function Header({ navigation, settings }: Props) {
               <PhoneIcon />
               <span>{settings.phone.display}</span>
             </a>
-            <Link className="btn btn-green" href={settings.primaryCta.href}>
+            <Link className="btn btn-green" href={settings.primaryCta.href} prefetch={false}>
               {settings.primaryCta.label}
             </Link>
             <a className="icon-btn" href={`tel:${settings.phone.tel}`} aria-label={`Call ${settings.phone.display}`}>
@@ -165,7 +165,7 @@ export function Header({ navigation, settings }: Props) {
         <a className="phone" href={`tel:${settings.phone.tel}`}>
           {settings.phone.display}
         </a>
-        <Link className="btn btn-green" href={settings.primaryCta.href}>
+        <Link className="btn btn-green" href={settings.primaryCta.href} prefetch={false}>
           {settings.primaryCta.label}
         </Link>
       </div>

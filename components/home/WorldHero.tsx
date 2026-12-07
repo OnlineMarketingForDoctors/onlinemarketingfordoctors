@@ -29,10 +29,10 @@ export function WorldHero({ hero, settings }: { hero: HomeHero; settings: SiteSe
           </p>
           {/* the button and the rating stack on the left; the film fills their height on the right */}
           <div className="hero-cta rv" style={delay(".3s")}>
-            <Link className="btn btn-green btn-lg" href={hero.primaryCta.href}>
+            <Link className="btn btn-green btn-lg" href={hero.primaryCta.href} prefetch={false}>
               {hero.primaryCta.label}
             </Link>
-            <Link className="badge badge-g" href={googleRating.href}>
+            <Link className="badge badge-g" href={googleRating.href} prefetch={false}>
               <Image className="g" src="/assets/brand/google-g.webp" alt="" width={34} height={34} />
               <span>
                 <b>
